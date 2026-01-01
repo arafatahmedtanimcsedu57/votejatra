@@ -1,0 +1,13 @@
+// Re-export all animated icons from lucide-animated
+export { BellIcon } from "./bell"
+export { CalendarCheckIcon } from "./calendar-check"
+export { ChevronDownIcon } from "./chevron-down"
+export { CheckIcon } from "./check"
+export { DeleteIcon } from "./delete"
+export { HomeIcon } from "./home"
+export { MapPinIcon } from "./map-pin"
+export { MoonIcon } from "./moon"
+export { PlusIcon } from "./plus"
+export { SettingsIcon } from "./settings"
+export { SunIcon } from "./sun"
+export { UsersIcon } from "./users"
